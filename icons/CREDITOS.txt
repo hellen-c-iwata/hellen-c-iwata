@@ -1,0 +1,2 @@
+Os logotipos em icons/ vêm do projeto Devicon (licença MIT, https://github.com/devicons/devicon)
+e pertencem às respectivas empresas.
